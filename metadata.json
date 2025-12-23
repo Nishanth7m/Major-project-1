@@ -1,0 +1,7 @@
+{
+  "name": "DevShowcase: Full-Stack Project Demo Hub",
+  "description": "A comprehensive platform for developers to organize, document, and present their full-stack web applications. Features AI-powered script generation, interactive slide decks, and architectural visualization tools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
